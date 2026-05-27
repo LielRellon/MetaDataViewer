@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(ls \"/Users/fdc.liel-nc-web/Downloads/facebook-lielrellon-10_05_2025-xOtzlAce\" 2>/dev/null | head -20)",
+      "Read(//Users/fdc.liel-nc-web/Downloads/facebook-lielrellon-10_05_2025-xOtzlAce/**)",
+      "Bash(python3)",
+      "Bash(node --input-type=module -e ' *)",
+      "Read(//Users/fdc.liel-nc-web/PersonalProjects/**)",
+      "Read(//Users/fdc.liel-nc-web/.Trash/**)"
+    ]
+  }
+}
